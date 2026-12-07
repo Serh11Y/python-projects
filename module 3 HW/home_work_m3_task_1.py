@@ -1,5 +1,5 @@
 
-# we are impotring necessary module
+# we are importing necessary module
 from datetime import datetime
 
 # This function calculates the number of days from the input date to today
