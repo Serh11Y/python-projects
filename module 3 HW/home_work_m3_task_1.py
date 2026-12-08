@@ -7,7 +7,7 @@ def get_days_from_today(input_date):
         datetime_object = datetime.strptime(input_date, '%Y-%m-%d')
         today = datetime.today()
         delta = today - datetime_object
-        return delta.days
+        return int(delta.days)
 
 # Main program loop
 input_date = input("Enter a date in YYYY-MM-DD format: ")
